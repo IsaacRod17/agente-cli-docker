@@ -1,0 +1,6 @@
+pydantic
+typer
+docker
+pytest
+requests
+python-dotenv
