@@ -43,8 +43,8 @@ agente-cli-docker/
 ```
 ## Requisitos Previos
 
-- **Python 3.10+**
-- **Ollama** instalado y ejecutándose localmente (`http://localhost:11434`) con el modelo `gemma4:12b`:
+- **Python 3.10+** y **Git** instalados.
+- **Ollama** ejecutándose localmente (`http://localhost:11434`) con el modelo `gemma4:12b` (recomendado contar con al menos 16 GB de RAM u 8 GB de VRAM):
   ```bash
   ollama pull gemma4:12b
   ```
