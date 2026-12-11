@@ -39,3 +39,16 @@ agente-cli-docker/
 ├── main.py                  # Punto de entrada de la CLI
 ├── pyproject.toml           # Configuración del proyecto
 └── requirements.txt         # Dependencias de Python
+
+```
+## Requisitos Previos
+
+- **Python 3.10+**
+- **Ollama** instalado y ejecutándose localmente (`http://localhost:11434`) con el modelo `gemma4:12b`:
+  ```bash
+  ollama pull gemma4:12b
+  ```
+- **Docker Desktop** activo con la imagen base descargada:
+  ```bash
+  docker pull python:3.10-slim
+  ```
